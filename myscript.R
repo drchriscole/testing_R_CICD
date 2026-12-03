@@ -1,5 +1,5 @@
 
-source("lib.R")
+source("/home/runner/work/testing_R_CICD/testing_R_CICD/lib.R")
 
 print("Hello from R!")
 
